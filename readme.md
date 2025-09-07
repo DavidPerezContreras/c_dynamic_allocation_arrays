@@ -1,18 +1,5 @@
-# 📐  C Hello World
+# 📐  C Dynamic allocated arrays
 
-A C hello world that causes a buffer overflow to test the runtime checks
+A C program that creates and prints a dynamic allocated array using char ** and malloc()
 
 ---
-
-### 🔧 Debugging with VS Code
-
-The `launch.json` file assumes your executable is named `hello_world.exe`.  
-If you change the project name in `CMakeLists.txt`, make sure to update the `"program"` path in `launch.json`:
-
-```cmake
-project(example_project)
-```
-
-```json
-"program": "${workspaceFolder}/build/Debug/example_project.exe"
-```
